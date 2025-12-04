@@ -1,0 +1,4 @@
+[console_scripts]
+scifi = scifi.pipeline:main
+scifi-summarizer = scifi.scripts.summarizer:main
+
